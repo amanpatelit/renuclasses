@@ -101,10 +101,7 @@
     $("c-fee").textContent = `Fee: ${SITE.fee}`;
   }
 
-  if (SITE.teacherName) {
-    $("t-name").textContent = SITE.teacherName;
-    $("t-name").hidden = false;
-  }
+  if (SITE.teacherName) $("t-name").textContent = SITE.teacherName;
   if (SITE.teacherAbout) $("t-about").textContent = SITE.teacherAbout;
 
   $("year").textContent = new Date().getFullYear();
