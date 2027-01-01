@@ -96,5 +96,16 @@
     location.href = `https://wa.me/${wa}?text=${encodeURIComponent(text)}`;
   };
 
+  if (SITE.fee) {
+    $("fee").textContent = `The fee is ${SITE.fee}.`;
+    $("c-fee").textContent = `Fee: ${SITE.fee}`;
+  }
+
+  if (SITE.teacherName) {
+    $("t-name").textContent = SITE.teacherName;
+    $("t-name").hidden = false;
+  }
+  if (SITE.teacherAbout) $("t-about").textContent = SITE.teacherAbout;
+
   $("year").textContent = new Date().getFullYear();
 }

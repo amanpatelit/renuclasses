@@ -10,6 +10,13 @@ const SITE = {
   // Google Maps share link
   mapLink: "",
 
+  // Fee as it should appear on the page
+  fee: "₹2,000 per student",
+
+  // Teacher's name and a short introduction (qualification, experience, subjects)
+  teacherName: "",
+  teacherAbout: "",
+
   // Sample timings: replace with the real ones, then set timingsConfirmed to true
   timingsConfirmed: false,
   timings: [
