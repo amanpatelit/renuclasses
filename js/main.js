@@ -73,7 +73,7 @@
   const wa = SITE.whatsapp.replace(/\D/g, "");
   $("contact").innerHTML = [
     ["Phone", SITE.phone && link("tel:" + SITE.phone.replace(/[^\d+]/g, ""), SITE.phone)],
-    ["WhatsApp", wa && link("https://wa.me/" + wa, "Message us")],
+    ["WhatsApp", wa && link("https://wa.me/" + wa, wa.replace(/^91(\d{5})(\d{5})$/, "+91 $1 $2"))],
     ["Email", SITE.email && link("mailto:" + SITE.email, SITE.email)],
     ["Centre", SITE.address && esc(SITE.address) + (SITE.mapLink ? "<br>" + link(SITE.mapLink, "Open in Maps") : "")],
   ].map(([k, v]) => `<dt>${k}</dt><dd>${v || todo}</dd>`).join("");
