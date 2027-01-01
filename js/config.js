@@ -1,12 +1,12 @@
 // Edit this file to update the website. Nothing else needs to change.
 const SITE = {
   // WhatsApp number with country code, digits only, e.g. "91XXXXXXXXXX"
-  whatsapp: "",
+  whatsapp: "916386266506",
   // Phone number as it should appear on the page
   phone: "",
   email: "",
   // Full address of the centre for offline classes
-  address: "",
+  address: "190 M.L., Jarauli Phase 2, Kanpur Nagar",
   // Google Maps share link
   mapLink: "",
 
