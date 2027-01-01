@@ -51,6 +51,7 @@
     $("c-about").textContent = senior ? about[stream] : about;
     $("c-subjects").innerHTML = (senior ? subjects[stream] : subjects).map(s => `<li>${s}</li>`).join("");
     $("c-time").textContent = t ? `${t.days}, ${t[mode]}${SITE.timingsConfirmed ? "" : " (sample timing)"}` : "Ask us for the current batch";
+    $("c-fee").textContent = t ? `Fee: ${t.fee} per student` : "";
     $("c-place").textContent = mode === "offline" ? "At our centre, in the classroom" : "Live at home, on a phone, tablet or laptop";
     $("c-ask").textContent = `Ask about Class ${cls} ${mode}`;
   }
@@ -65,7 +66,7 @@
   draw();
 
   $("times").innerHTML = SITE.timings.map(t =>
-    `<tr><th scope="row">Class ${esc(t.classes)}</th><td data-l="Days">${esc(t.days)}</td><td data-l="Offline">${esc(t.offline)}</td><td data-l="Online">${esc(t.online)}</td></tr>`).join("");
+    `<tr><th scope="row">Class ${esc(t.classes)}</th><td data-l="Days">${esc(t.days)}</td><td data-l="Offline">${esc(t.offline)}</td><td data-l="Online">${esc(t.online)}</td><td data-l="Fee per student">${esc(t.fee)}</td></tr>`).join("");
   $("times-note").hidden = SITE.timingsConfirmed;
 
   const link = (href, text) => `<a href="${esc(href)}">${esc(text)}</a>`;
@@ -96,10 +97,7 @@
     location.href = `https://wa.me/${wa}?text=${encodeURIComponent(text)}`;
   };
 
-  if (SITE.fee) {
-    $("fee").textContent = `The fee is ${SITE.fee}.`;
-    $("c-fee").textContent = `Fee: ${SITE.fee}`;
-  }
+  $("fee").textContent = "Fee per student: " + SITE.timings.map(t => `Class ${t.classes}, ${t.fee}`).join("; ") + ".";
 
   if (SITE.teacherName) $("t-name").textContent = SITE.teacherName;
   if (SITE.teacherAbout) $("t-about").textContent = SITE.teacherAbout;
