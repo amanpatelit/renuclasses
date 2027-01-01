@@ -8,4 +8,4 @@ It is a static site with no build step. Open `index.html` in a browser to view i
 - `js/main.js`: subjects and descriptions for each class, and the enquiry form
 - `index.html`: page text
 - `css/style.css`: design
-- `images/teacher.jpg`: teacher photo
+- `images/`: teacher and classroom photos

@@ -66,6 +66,10 @@ dd:last-child{margin:0}
 .teacher dl div{display:grid;grid-template-columns:110px minmax(0,1fr);padding:12px 0;border-bottom:1px solid var(--line)}
 .teacher dd{margin:0;font-weight:600}
 
+.moment{padding-bottom:0}
+.moment p{margin-top:10px;font-size:19px}
+.moment img{display:block;width:100%;height:auto;margin-top:28px;border-radius:18px}
+
 table{width:100%;border-collapse:collapse;margin-top:24px;font-size:19px}
 th,td{text-align:left;padding:16px 12px 16px 0;border-bottom:1px solid var(--line)}
 thead th{font-size:16px;border-bottom:2px solid var(--ink)}
@@ -100,6 +104,7 @@ footer{background:var(--ink);color:#fff;display:flex;flex-wrap:wrap;justify-cont
 }
 @media(max-width:640px){
   .cmp,.join ol{grid-template-columns:minmax(0,1fr)}
+  .moment img{aspect-ratio:4/3;object-fit:cover;object-position:33% 50%}
   thead{display:none}
   tr{display:block;padding:14px 0;border-bottom:1px solid var(--line)}
   tbody th,td{display:block;border:0;padding:2px 0}
